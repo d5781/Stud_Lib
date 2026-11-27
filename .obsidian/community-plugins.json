@@ -4,5 +4,9 @@
   "obsidian-admonition",
   "mathlive",
   "obsidian-latex-suite",
-  "image-converter"
+  "image-converter",
+  "code-styler",
+  "obsidian-excel-to-markdown-table",
+  "home-pages",
+  "copilot"
 ]
