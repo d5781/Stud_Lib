@@ -11,28 +11,16 @@
             "id": "d1416f48dc838a22",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "bases",
               "state": {
-                "file": "Математика/Дискретная математика/Понятие функции и отношений множеств.md",
-                "mode": "source",
-                "source": false
+                "file": "Без названия.base",
+                "viewName": "Таблица"
               },
-              "icon": "lucide-file",
-              "title": "Понятие функции и отношений множеств"
-            }
-          },
-          {
-            "id": "e153eb6bf4588ec8",
-            "type": "leaf",
-            "state": {
-              "type": "home-pages-view",
-              "state": {},
-              "icon": "home",
-              "title": "首页 副本"
+              "icon": "lucide-table",
+              "title": "Без названия"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -193,16 +181,32 @@
       "templates:Вставить шаблон": false,
       "command-palette:Открыть палитру команд": false,
       "bases:Создать новую базу": false,
-      "obsidian-excalidraw-plugin:Создать новый чертеж": false,
-      "home-pages:打开首页": false
+      "obsidian-excalidraw-plugin:Создать новый чертеж": false
     }
   },
-  "active": "e153eb6bf4588ec8",
+  "active": "d1416f48dc838a22",
   "lastOpenFiles": [
+    "Cadence/Templates/activity.md",
+    "Mine",
+    "Cadence/Templates/certification.md",
+    "Cadence/Templates/daily.md",
+    "Математика/Дискретная математика/Понятие функции и отношений множеств.md",
+    "Cadence/Templates/deal.md",
+    "Cadence/Templates/project.md",
+    "Cadence/Templates/sequence.md",
+    "Cadence/Templates/lead.md",
+    "Cadence/Templates/commission.md",
+    "Cadence/Templates/registration.md",
+    "Cadence/Templates/partner.md",
+    "Cadence/Templates/company.md",
+    "Cadence/Templates/contact.md",
+    "daily/2026-11-27.md",
+    "Cadence/Templates",
+    "daily",
+    "Cadence",
     "_scripts/home-pages/demo-widget.js",
     "_scripts/home-pages",
     "_scripts",
-    "Математика/Дискретная математика/Понятие функции и отношений множеств.md",
     "Операционные/Лабораторная 3.md",
     "data/image-44.png",
     "data/image-43.png",
@@ -212,35 +216,17 @@
     "Без названия.base",
     "Без названия.canvas",
     "Без названия.md",
-    "Всякая штука/scrcpy - экран планшета.md",
-    "Всякая штука",
+    "Mine/Всякая штука/scrcpy - экран планшета.md",
+    "Mine/Всякая штука",
     "Excalidraw/Drawing 2026-11-24 23.12.59.excalidraw.md",
-    "Всякая штука/Просьба/Скачать аня.md",
-    "Всякая штука/Просьба",
+    "Mine/Всякая штука/Просьба/Скачать аня.md",
     "Прог. Базы Данных (БД)/212/ТИПЫ ОГРАНИЧЕНИЙ.md",
     "Прог. Базы Данных (БД)/212/Структуры баз данных.md",
     "Прог. Базы Данных (БД)/526/Справка по командам/CREATE TABLE.md",
     "Прог. Базы Данных (БД)/526/Справка по командам/CHECK.md",
-    "Прог. Базы Данных (БД)/526/Справка по командам/DEFAULT.md",
-    "Прог. Базы Данных (БД)/526/Справка по командам/EXCLUDE.md",
-    "Прог. Базы Данных (БД)/526/Справка по командам/FOREIGN KEY.md",
-    "Прог. Базы Данных (БД)/526/Справка по командам/SERIAL.md",
-    "Прог. Базы Данных (БД)/526/Содержание файла начала работы с постгрусом.md",
-    "Прог. Базы Данных (БД)/526/КОМ даун.md",
-    "Прог. Базы Данных (БД)/526/Обряд.md",
-    "Прог. Базы Данных (БД)/212/Реляционная алгебра..md",
-    "Excalidraw/Drawing 2026-11-18 13.10.49.excalidraw.md",
-    "data/table-4db940c5-cb46-4b88-a910-149dcb6f0e88.xlsx",
     "data/image-42.png",
-    "Прог. Базы Данных (БД)/526/Без названия",
-    "Прог. Базы Данных (БД)/526/Справка по командам",
     "data/image-41.png",
     "data/image-40.png",
-    "Прог. Базы Данных (БД)/212",
-    "Прог. Базы Данных (БД)/144/Зачет БД.md",
-    "Курсовая работа/2/Задачи.md",
-    "Курсовая работа/1/Без названия.md",
-    "Математика/Теория Вероятностей и Математическая статичтика/Рекомендованная Литература.md",
     "data/image-39.png",
     "data/image-38.png",
     "data/map.png",
